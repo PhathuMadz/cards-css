@@ -1,0 +1,43 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(98, 197, 255);
+}
+
+.services{
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.services h1{
+    color: rgb(88, 88, 88);
+}
+
+.services-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-card{
+    background-color: rgb(2, 66, 241);
+    width: 247px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgb(255, 0, 0);
+    transform: transform 0.3s;
+}
+
+.service-card:hover{
+    transform: translateY(-10px);
+}
+
+.service-card h2{
+    color: rgb(236, 236, 236);
+}
+
+.service-card p{
+    font-size: 12px;
+    color: black;
+}
